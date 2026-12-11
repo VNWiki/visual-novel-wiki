@@ -12,23 +12,21 @@ It doesn't really do anything different than other linux game launchers do, but 
 - Download proton-ge and wine (normal and wow64 builds) runners directly from the application.
 - Create and manage prefixes with video codecs and winetricks easily from interface.
 - Game management to test games easily in all diferent prefixes with useful environment variables for VNs.
-- Emulated games for some platforms.
-- Real time tracking support to have an accurate play time count.
+- Sync game savedata between devices with Google Drive.
+- Emulated games for some platforms, including PC-98.
+- Real time tracking support to have an accurate playtime count.
 - VNDB and SteamgridDB api integration to get covers images, hero layouts and direct links.
 - Easy texthooking.
-- Sync game savedata seamlessly between devices running lvnm.
 - Import and export game and prefixes configuration.
 - Create Steam shortcuts with covers for the Steam Deck.
 - PySide QT 6 interface.
 
 ## Installation
 
-Download latest appimage from a tagged release: <https://github.com/uunniiblog/linux-vn-manager-lvnm/releases>
+Download latest appimage or flatpak from a tagged release: <https://github.com/uunniiblog/linux-vn-manager-lvnm/releases>
 
-It bundles umu and winetricks so it runs smoothly in the Steam Deck.
-
-> [!warning] Steam Deck users
-> If you are using the vanilla prefix, you will need to manually install [GStreamer libraries](/steam-deck/install-gstreamer-libraries) for it to play videos correctly.
+> [!warning] SteamOS or similar
+> It is recommended to install the flatpak release to have better compatibility out of the box with GStreamer libraries.
 
 ## How to use
 
